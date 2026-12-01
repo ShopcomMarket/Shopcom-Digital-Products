@@ -2,6 +2,9 @@
 
 Direct download links :
 
+Four Seasons – Vivaldi download link : (Product Price : 10 $) (Size : 59.5 MB)
+https://www.shopcom.tn/product/four-seasons-vivaldi/download
+
 Halima – Zied Gharsa | حليمة – زياد غرسة download link : (Product Price : 10 $) (Size : 135 MB)
 https://www.shopcom.tn/product/halima-zied-gharsa/download
 
@@ -239,6 +242,9 @@ https://www.shopcom.tn/product/solidworks-2023-sp5-0-premium/download
 ------------------------------------------------------------------------------------------------
 
 Torrent download links :
+
+Four Seasons – Vivaldi torrent download link : (Product Price : 10 $) (Size : 59.5 MB)
+https://www.shopcom.tn/product/four-seasons-vivaldi/torrent-download
 
 Halima – Zied Gharsa | حليمة – زياد غرسة torrent download link : (Product Price : 10 $) (Size : 135 MB)
 https://www.shopcom.tn/product/halima-zied-gharsa/torrent-download
