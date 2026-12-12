@@ -2,6 +2,9 @@
 
 Direct download links :
 
+EA SPORTS FC 27 download link : (Product Price : 100 $) (Size : 75.4 GB)
+https://www.shopcom.tn/product/ea-sports-fc-27/download
+
 Four Seasons – Vivaldi download link : (Product Price : 10 $) (Size : 59.5 MB)
 https://www.shopcom.tn/product/four-seasons-vivaldi/download
 
@@ -242,6 +245,9 @@ https://www.shopcom.tn/product/solidworks-2023-sp5-0-premium/download
 ------------------------------------------------------------------------------------------------
 
 Torrent download links :
+
+EA SPORTS FC 27 torrent download link : (Product Price : 100 $) (Size : 75.4 GB)
+https://www.shopcom.tn/product/ea-sports-fc-27/torrent-download
 
 Four Seasons – Vivaldi torrent download link : (Product Price : 10 $) (Size : 59.5 MB)
 https://www.shopcom.tn/product/four-seasons-vivaldi/torrent-download
