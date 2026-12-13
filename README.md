@@ -2,6 +2,9 @@
 
 Direct download links :
 
+Islamic Supplications – أدعية إسلامية download link : (Product Price : Free) (Size : 262 MB)
+https://www.shopcom.tn/product/islamic-supplications/download
+
 EA SPORTS FC 27 download link : (Product Price : 100 $) (Size : 75.4 GB)
 https://www.shopcom.tn/product/ea-sports-fc-27/download
 
@@ -245,6 +248,9 @@ https://www.shopcom.tn/product/solidworks-2023-sp5-0-premium/download
 ------------------------------------------------------------------------------------------------
 
 Torrent download links :
+
+Islamic Supplications – أدعية إسلامية torrent download link : (Product Price : Free) (Size : 262 MB)
+https://www.shopcom.tn/product/islamic-supplications/torrent-download
 
 EA SPORTS FC 27 torrent download link : (Product Price : 100 $) (Size : 75.4 GB)
 https://www.shopcom.tn/product/ea-sports-fc-27/torrent-download
