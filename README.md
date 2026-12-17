@@ -2,6 +2,9 @@
 
 Direct download links :
 
+Sahih Muslim - صحيح مسلم download link : (Product Price : 11 $) (Size : 36.8 MB)
+https://www.shopcom.tn/product/sahih-muslim/download
+
 Islamic Supplications – أدعية إسلامية download link : (Product Price : Free) (Size : 262 MB)
 https://www.shopcom.tn/product/islamic-supplications/download
 
@@ -248,6 +251,9 @@ https://www.shopcom.tn/product/solidworks-2023-sp5-0-premium/download
 ------------------------------------------------------------------------------------------------
 
 Torrent download links :
+
+Sahih Muslim - صحيح مسلم torrent download link : (Product Price : 11 $) (Size : 36.8 MB)
+https://www.shopcom.tn/product/sahih-muslim/torrent-download
 
 Islamic Supplications – أدعية إسلامية torrent download link : (Product Price : Free) (Size : 262 MB)
 https://www.shopcom.tn/product/islamic-supplications/torrent-download
