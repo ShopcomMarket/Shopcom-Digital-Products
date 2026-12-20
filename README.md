@@ -2,6 +2,9 @@
 
 Direct download links :
 
+Paganini Caprices - David Garrett download link : (Product Price : 12 $) (Size : 123 MB)
+https://www.shopcom.tn/product/paganini-caprices-david-garrett/download
+
 Sahih Muslim - صحيح مسلم download link : (Product Price : 11 $) (Size : 36.8 MB)
 https://www.shopcom.tn/product/sahih-muslim/download
 
@@ -251,6 +254,9 @@ https://www.shopcom.tn/product/solidworks-2023-sp5-0-premium/download
 ------------------------------------------------------------------------------------------------
 
 Torrent download links :
+
+Paganini Caprices - David Garrett torrent download link : (Product Price : 12 $) (Size : 123 MB)
+https://www.shopcom.tn/product/paganini-caprices-david-garrett/torrent-download
 
 Sahih Muslim - صحيح مسلم torrent download link : (Product Price : 11 $) (Size : 36.8 MB)
 https://www.shopcom.tn/product/sahih-muslim/torrent-download
