@@ -2,7 +2,7 @@
 
 Direct download links :
 
-Names of Allah – أسماء الله الحسنى download link : (Product Price : Free) (Size : 661 MB
+Names of Allah – أسماء الله الحسنى download link : (Product Price : Free) (Size : 661 MB)
 https://www.shopcom.tn/product/names-of-allah/download
 
 Paganini Caprices - David Garrett download link : (Product Price : 12 $) (Size : 123 MB)
