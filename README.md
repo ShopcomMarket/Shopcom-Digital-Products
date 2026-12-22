@@ -2,6 +2,9 @@
 
 Direct download links :
 
+Names of Allah – أسماء الله الحسنى download link : (Product Price : Free) (Size : 661 MB
+https://www.shopcom.tn/product/names-of-allah/download
+
 Paganini Caprices - David Garrett download link : (Product Price : 12 $) (Size : 123 MB)
 https://www.shopcom.tn/product/paganini-caprices-david-garrett/download
 
@@ -254,6 +257,9 @@ https://www.shopcom.tn/product/solidworks-2023-sp5-0-premium/download
 ------------------------------------------------------------------------------------------------
 
 Torrent download links :
+
+Names of Allah – أسماء الله الحسنى torrent download link : (Product Price : Free) (Size : 661 MB
+https://www.shopcom.tn/product/names-of-allah/torrent-download
 
 Paganini Caprices - David Garrett torrent download link : (Product Price : 12 $) (Size : 123 MB)
 https://www.shopcom.tn/product/paganini-caprices-david-garrett/torrent-download
